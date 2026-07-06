@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+
+  --color-admin-bg: #F4F5F7;
+  --color-admin-surface: #FFFFFF;
+  --color-admin-border: #E4E7EC;
+  --color-admin-text-primary: #1D2939;
+  --color-admin-text-secondary: #667085;
+  --color-admin-text-disabled: #98A2B3;
+
+  --color-admin-brand: #3B0B14;
+  --color-admin-brand-light: #F7E9EA;
+  --color-admin-accent: #C89B3C;
+
+  --color-admin-success: #12B76A;
+  --color-admin-success-bg: #ECFDF3;
+  --color-admin-warning: #F79009;
+  --color-admin-warning-bg: #FFFAEB;
+  --color-admin-danger: #F04438;
+  --color-admin-danger-bg: #FEF3F2;
+  --color-admin-info: #2E90FA;
+  --color-admin-info-bg: #EFF8FF;
+}
+
+/* Accessibility Focus Ring styles */
+*:focus-visible {
+  outline: 2px solid var(--color-admin-brand) !important;
+  outline-offset: 2px !important;
+}
+
+body {
+  background-color: var(--color-admin-bg);
+  color: var(--color-admin-text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+/* Utility to hide scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Indeterminate progress bar for Bulk Import */
+@keyframes indeterminate {
+  0%   { transform: translateX(-100%) scaleX(0.5); }
+  50%  { transform: translateX(100%) scaleX(1.2); }
+  100% { transform: translateX(200%) scaleX(0.5); }
+}
+
+/* Modal entry animation */
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95) translateY(-6px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
